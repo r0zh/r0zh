@@ -1,5 +1,3 @@
-### Roberto Sánchez Martín
-
 Cybersecurity & AI student at the University of Málaga (3rd year).
 Open to internships in security, AI and software engineering.
 
